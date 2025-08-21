@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Nature Travellers</string>
+    <string name="next2_title">Adventure lives out there — go live it.</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+    <string name="sign_in">Sign In</string>
+</resources>
