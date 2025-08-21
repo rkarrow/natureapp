@@ -1,89 +1,113 @@
-<?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent" android:layout_height="match_parent"
-    android:background="@color/white">
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_gradient"
+    >
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:padding="16dp">
 
+        <!-- Top Background Image -->
 
-        <ImageView
-            android:id="@+id/imgLoginTop"
-            android:layout_width="match_parent"
-            android:layout_height="280dp"
-            android:background="@drawable/rounded_image"
-            android:clipToOutline="true"
-            android:scaleType="centerCrop"
-            android:src="@drawable/miami_bayside_marketplace"
-
-
-            tools:layout_editor_absoluteX="0dp"
-            tools:layout_editor_absoluteY="-17dp" />
+        <!-- White Rounded Card -->
 
         <LinearLayout
-            android:layout_width="match_parent"
+            android:id="@+id/loginCard"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:background="@drawable/rounded_image"
+            android:elevation="8dp"
             android:orientation="vertical"
             android:padding="24dp"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="1.0"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/imgLoginTop">
+            tools:layout_editor_absoluteY="432dp">
 
+            <!-- Email -->
+            <EditText
+                android:id="@+id/emailInput"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/rounded_input_bg"
+                android:hint="@string/email_hint"
+                android:inputType="textEmailAddress"
+                android:padding="12dp" />
+
+            <!-- Password -->
+            <EditText
+                android:id="@+id/passwordInput"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/rounded_input_bg"
+                android:hint="@string/password_hint"
+                android:inputType="textPassword"
+                android:padding="12dp" />
+
+            <!-- Login Button -->
+            <Button
+                android:id="@+id/logininBtn"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/btn_gradient"
+                android:text="Log In"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white" />
+
+            <!-- Login Text -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Welcome Back, Explorer!"
-                android:textColor="@color/text_primary"
-                android:textSize="20sp"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp"
+                android:text="Don't have an account?"
+                android:textColor="@color/muted" />
+
+            <!-- Sign Up -->
+            <TextView
+                android:id="@+id/signUpBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="4dp"
+                android:text="Sign up"
+                android:textColor="@color/blue"
                 android:textStyle="bold" />
 
+            <!-- Social Icons -->
             <LinearLayout
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:orientation="vertical">
-
-
-                <EditText
-                    android:id="@+id/etEmail"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="12dp"
-                    android:background="@drawable/rounded_input_bg"
-                    android:hint="@string/email_hint"
-                    android:inputType="textEmailAddress"
-                    android:padding="12dp" />
-                <EditText
-                    android:id="@+id/etPassword"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="12dp"
-                    android:background="@drawable/rounded_input_bg"
-                    android:hint="@string/password_hint"
-                    android:inputType="textPassword"
-                    android:padding="12dp" />
-            </LinearLayout>
-
-            <Button
-                android:id="@+id/btnSignIn"
-                android:layout_width="match_parent"
-                android:layout_height="48dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/btn_gradient"
-                android:text="@string/sign_in"
-                android:textColor="@color/white" />
-
-            <TextView
-                android:id="@+id/tvSignUp"
-                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginTop="20dp"
                 android:gravity="center"
-                android:text="Don't have an account? Sign up"
-                android:textColor="@color/muted" />
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_margin="8dp"
+                    android:src="@drawable/_0464408" />
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_margin="8dp"
+                    android:src="@drawable/v982_d3_04" />
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_margin="8dp"
+                    android:src="@drawable/_934" />
+            </LinearLayout>
         </LinearLayout>
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>

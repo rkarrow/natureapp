@@ -20,10 +20,10 @@ class LoginActivity : AppCompatActivity() {
         setContentView(R.layout.activity_login) // 🔑 use your XML file name here
 
         // Bind views
-        etEmail = findViewById(R.id.etEmail)
-        etPassword = findViewById(R.id.etPassword)
-        btnSignIn = findViewById(R.id.btnSignIn)
-        tvSignUp = findViewById(R.id.tvSignUp)
+        etEmail = findViewById(R.id.emailInput)
+        etPassword = findViewById(R.id.passwordInput)
+        btnSignIn = findViewById(R.id.logininBtn)
+        tvSignUp = findViewById(R.id.signUpBtn)
 
         // Handle Sign In button click
         btnSignIn.setOnClickListener {
@@ -52,8 +52,8 @@ class LoginActivity : AppCompatActivity() {
             Toast.makeText(this, "Redirecting to Sign Up...", Toast.LENGTH_SHORT).show()
 
 
-            //val intent = Intent(this, RegisterActivity::class.java)
-            // startActivity(intent)
+            val intent = Intent(this,RegisterActivity::class.java)
+             startActivity(intent)
         }
     }
 }
