@@ -3,8 +3,10 @@ package com.example.natureapp
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import android.content.Intent
 
 class RegisterActivity : AppCompatActivity() {
 
@@ -16,7 +18,11 @@ class RegisterActivity : AppCompatActivity() {
         val nameInput = findViewById<EditText>(R.id.nameInput)
         val emailInput = findViewById<EditText>(R.id.emailInput)
         val passwordInput = findViewById<EditText>(R.id.passwordInput)
-        val signUpBtn = findViewById<Button>(R.id.signUpBtn)
+        val signUpBtn = findViewById<Button>(R.id.signUp)
+        val loginInBtn = findViewById<TextView>(R.id.logininBtn)
+
+
+     
 
         // Handle button click
         signUpBtn.setOnClickListener {
@@ -32,6 +38,10 @@ class RegisterActivity : AppCompatActivity() {
 
                 // 👉 Later you can save to Firebase or local DB
             }
+        }
+        loginInBtn.setOnClickListener {
+            Toast.makeText(this, "Go to Login Screen", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, LoginActivity::class.java))
         }
     }
 }

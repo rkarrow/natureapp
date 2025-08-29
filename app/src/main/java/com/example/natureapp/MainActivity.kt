@@ -28,7 +28,6 @@ class MainActivity : AppCompatActivity() {
         // 🔥 Touch listener for the whole screen
         mainView.setOnTouchListener { _, event ->
             if (event.action == MotionEvent.ACTION_DOWN) {
-                // When user touches the screen, go to NextActivity
                 val intent = Intent(this, Next1Activity::class.java)
                 startActivity(intent)
                 true

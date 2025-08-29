@@ -30,30 +30,15 @@ class LoginActivity : AppCompatActivity() {
             val email = etEmail.text.toString().trim()
             val password = etPassword.text.toString().trim()
 
-            if (email.isEmpty() || password.isEmpty()) {
-                Toast.makeText(this, "Please enter email and password", Toast.LENGTH_SHORT).show()
-            } else {
-                // Here you can validate login (hardcoded example)
-                if (email == "rashmikak217@gmail.com" && password == "12345678") {
-                    Toast.makeText(this, "Login Successful 🎉", Toast.LENGTH_SHORT).show()
 
-                    // Example: Navigate to another activity
-                    val intent = Intent(this, Next1Activity::class.java)
-                    startActivity(intent)
-                    finish()
-                } else {
-                    Toast.makeText(this, "Invalid email or password ❌", Toast.LENGTH_SHORT).show()
-                }
-            }
+        }
+        btnSignIn.setOnClickListener {
+            // Navigate to Next2Activity
+            val intent = Intent(this, HomeActivity::class.java)
+            startActivity(intent)
         }
 
         // Handle Sign Up text click
-        tvSignUp.setOnClickListener {
-            Toast.makeText(this, "Redirecting to Sign Up...", Toast.LENGTH_SHORT).show()
 
-
-            val intent = Intent(this,RegisterActivity::class.java)
-             startActivity(intent)
-        }
     }
 }

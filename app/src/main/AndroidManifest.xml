@@ -13,15 +13,29 @@
         android:theme="@style/Theme.Natureapp"
         tools:targetApi="31">
         <activity
+            android:name=".ProfileEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivitySearch"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
+
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".horizantalscrollview"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
 
-
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".Next1Activity"
             android:exported="true" />
@@ -37,7 +51,36 @@
         <activity
             android:name=".RegisterActivity"
             android:exported="true" />
-
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true" />
+        <activity
+            android:name=".DestinationDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".LocationActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ScheduleActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MessagesActivity"
+            android:exported="true" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="true" />
+        <activity
+            android:name=".BookingDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PaymentDetailsActivity"
+            android:exported="true" />
+        <activity
+            android:name=".PaymentSuccessActivity"
+            android:exported="true" />
+        <activity
+            android:name=".Mapsactivity"
+            android:exported="true" />
     </application>
 
 </manifest>

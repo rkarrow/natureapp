@@ -1,46 +1,54 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_gradient"
->
+    android:fillViewport="true"
+    android:background="@drawable/bg_gradient">
 
-<ImageView
-            android:id="@+id/imgOnboard1"
-            android:layout_width="650dp"
-            android:layout_height="480dp"
-            android:scaleType="centerCrop"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.581"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-            android:src="@drawable/vertical_shot_male_lying_hammock_beside_waterfall_flowing_down_from_hill" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/vertical_shot_male_lying_hammock_beside_waterfall_flowing_down_from_hill">
 
-        <!-- Background Image -->
+        <!-- Top Background Image -->
 
         <!-- White Rounded Card -->
+        <ImageView
+            android:id="@+id/imgOnboard1"
+            android:layout_width="626dp"
+            android:layout_height="448dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/vertical_shot_male_lying_hammock_beside_waterfall_flowing_down_from_hill"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
 
         <LinearLayout
-            android:id="@+id/linearLayout2"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:id="@+id/login"
+            android:layout_width="390dp"
+            android:layout_height="445dp"
+            android:layout_marginTop="4dp"
             android:background="@drawable/rounded_image"
+            android:elevation="8dp"
             android:orientation="vertical"
             android:padding="24dp"
-            tools:layout_editor_absoluteX="0dp"
-            tools:layout_editor_absoluteY="458dp">
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.476"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imgOnboard1">
 
+            <!-- Email -->
             <EditText
                 android:id="@+id/nameInput"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
+                android:layout_marginTop="12dp"
                 android:background="@drawable/rounded_input_bg"
                 android:hint="@string/name_hint"
+                android:inputType="textEmailAddress"
                 android:padding="12dp" />
-
             <EditText
                 android:id="@+id/emailInput"
                 android:layout_width="match_parent"
@@ -48,8 +56,10 @@
                 android:layout_marginTop="12dp"
                 android:background="@drawable/rounded_input_bg"
                 android:hint="@string/email_hint"
+                android:inputType="textEmailAddress"
                 android:padding="12dp" />
 
+            <!-- Password -->
             <EditText
                 android:id="@+id/passwordInput"
                 android:layout_width="match_parent"
@@ -60,38 +70,42 @@
                 android:inputType="textPassword"
                 android:padding="12dp" />
 
-            <!-- Sign Up Button -->
+            <!-- Login Button -->
             <Button
-                android:id="@+id/signUpBtn"
+                android:id="@+id/signUp"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="20dp"
                 android:background="@drawable/btn_gradient"
-                android:text="Sign Up"
+                android:text="Sign In"
+                android:textAllCaps="false"
                 android:textColor="@android:color/white" />
 
             <!-- Login Text -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_gravity="center"
                 android:layout_marginTop="16dp"
-                android:gravity="center"
-                android:text="Don't have an account? "
+                android:text="have an account?"
                 android:textColor="@color/muted" />
 
-            <!-- Social Icons -->
+            <!-- Sign Up -->
             <TextView
+                android:id="@+id/logininBtn"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:gravity="center"
-                android:text="Login in "
-                android:textColor="@color/blue" />
+                android:layout_gravity="center"
+                android:layout_marginTop="4dp"
+                android:text="Login In"
+                android:textColor="@color/blue"
+                android:textStyle="bold" />
 
+            <!-- Social Icons -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginTop="20dp"
                 android:gravity="center"
                 android:orientation="horizontal">
 
@@ -99,23 +113,21 @@
                     android:layout_width="40dp"
                     android:layout_height="40dp"
                     android:layout_margin="8dp"
-                    android:src="@drawable/_0464408"
-                    tools:srcCompat="@drawable/_0464408" />
+                    android:src="@drawable/_0464408" />
 
                 <ImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
                     android:layout_margin="8dp"
-                    android:src="@drawable/v982_d3_04"
-                    tools:srcCompat="@drawable/v982_d3_04" />
+                    android:src="@drawable/v982_d3_04" />
 
                 <ImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
                     android:layout_margin="8dp"
-                    android:src="@drawable/_934"
-                    tools:srcCompat="@drawable/_0483410" />
+                    android:src="@drawable/_934" />
             </LinearLayout>
         </LinearLayout>
-    </androidx.constraintlayout.widget.ConstraintLayout>
 
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
